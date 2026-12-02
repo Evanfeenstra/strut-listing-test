@@ -1,0 +1,3 @@
+package: listing-test/hello
+version: 0.1.0
+description: A test package. It checks that a box can list a package kept in git on an index.
